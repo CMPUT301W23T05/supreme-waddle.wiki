@@ -13,13 +13,13 @@
 | fgbonill  | toBFrank  |
 
 ### Meetings
-* [Meeting 1](https://github.com/CMPUT301W23T05/Nerds/wiki/Meeting-Minutes-1:-Feburary-8,-2023)
+* [Meeting 1](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1)
 
 ### Project Milestones
 * Part 1: 
   - add team.txt
 * Part 2:
-  - [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W23T05/projects/1)
+  - [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W23T05/projects/2)
   - (add) Addressing feedback
   - (add) Kanban board - tracks user stories in progress
   - (add) Storyboard - diagram app layout
