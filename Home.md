@@ -23,7 +23,7 @@
   - (add) Addressing feedback
   - (add) Kanban board - tracks user stories in progress
   - (add) Storyboard - diagram app layout
-  - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
+  - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
 
 * Part 3:
 
