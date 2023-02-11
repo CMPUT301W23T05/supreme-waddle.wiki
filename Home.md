@@ -2,7 +2,7 @@
 
 // insert project description here
 
-### Members:
+## Members:
 | CCID  | Github Username|
 | ------------- | ------------- |
 | jwan3  | Maia580  |
@@ -12,10 +12,10 @@
 | suyeon6  | sopiakim  |
 | fgbonill  | toBFrank  |
 
-### Meetings
+## Meetings
 * [Meeting 1](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1)
 
-### Project Milestones
+## Project Milestones
 * Part 1: 
   - add team.txt
 * Part 2:
