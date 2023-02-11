@@ -14,10 +14,10 @@ Members attending:
 * Document your meeting minutes, along with questions asked and solved
 * Keep track of questions to be asked!
 * Divided into groups of two and divided the tasks as follows:
-  - Ahmed and Aaron working on storyboard/interface
-  - Franco and Suyeon working on backlog
-  - Jing and Steven working on CRC cards
-  - Everyone were a part of using and making the github repository
+  - Ahmed and Aaron are working on the storyboard/interface
+  - Franco and Suyeon are working on the backlog
+  - Jing and Steven are working on CRC cards
+  - Everyone were a part of using and making the GitHub repository. CRC Cards are drafted with google files and drawn by EdrawMax
 
 Things to do:
 - Product Backlog
@@ -25,12 +25,13 @@ Things to do:
   - Add acceptance criteria for each task
   - Choose + assign tasks to be done for midway checkpt.
 - CRC Cards
-  - make it editable
+  - make it editable 
+  - make tables in GitHub
 - Storyboard/interface
   - Interface == pages
   - Storyboard == how pages connect to each other
 
-Weekly meetings on Monday at 3pm
+Weekly meetings on Monday at 3 pm
 
 For next week:
  - get started on Project Part 3
