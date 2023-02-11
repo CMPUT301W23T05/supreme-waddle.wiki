@@ -1,6 +1,6 @@
 ### QR Hunter
 
-![png image CRC Card](https://drive.google.com/file/d/1CN4MHNASlo7DSwty5q-h22-ehgG-ZmH9/view?usp=sharing)
+![](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
 
 [CRC Card ver6](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
 
