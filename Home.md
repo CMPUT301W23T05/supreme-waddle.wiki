@@ -19,9 +19,8 @@
 * Part 1: 
   - add team.txt
 * Part 2:
-  - [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W23T05/projects/2)
+  - [Product Backlog + Kanban board - lists + tracks all user stories](https://github.com/orgs/CMPUT301W23T05/projects/5)
   - (add) Addressing feedback
-  - (add) Kanban board - tracks user stories in progress
   - (add) Storyboard - diagram app layout
   - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
 
