@@ -26,6 +26,8 @@
   - (add) Addressing feedback
   - (add) Storyboard - diagram app layout
   - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
+  - Tool use: Everyone was a part of using and making the GitHub repository. CRC Cards are drafted with google files and drawn by EdrawMax
+
 
 * Part 3:
 
