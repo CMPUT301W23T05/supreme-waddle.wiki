@@ -1,4 +1,4 @@
-### QR Hunter
+# QR Hunter
 
 ![](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
 
