@@ -15,11 +15,10 @@
 ## Meetings
 * [Meeting 1 - Done!](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1)
 * [Meeting 2 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-2)
-* [Meeting 3 - Not yet]
-* [Meeting 4 - Not yet]
-* [Meeting 5 - Not yet]
-* [Meeting 6 - Not yet]
-* [Meeting 7 - Not yet]
+* [Meeting 3 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-3)
+* [Meeting 4 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
+* [Meeting 5 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-5)
+* [Meeting 6 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-6)
 
 ## Project Milestones
 * Part 1: 
