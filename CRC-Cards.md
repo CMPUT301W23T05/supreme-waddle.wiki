@@ -21,3 +21,31 @@
 | |map|
 | |wallet|
 
+## Save:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| no large QR code save online| QR collector|
+| no large Photo saved online| Phone Camera|
+| no large avatar from user profile saved online|Photo|
+| no large map picture save online|Map|
+| check whether the player wants to save the user name for the next login|login|
+| |passwords list|
+| |Username list|
+||Wallet|
+
+## total score:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Track points collected by QR collector | QR collector|
+
+## Remember me:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Be able to remember players' usernames and passwords, so players don't have to log in with passwords every time | system|
+| |account|
+| |player profile|
+| |passwords list|
+| |Username list|
+
+
+
