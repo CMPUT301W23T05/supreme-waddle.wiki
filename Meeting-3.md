@@ -1,4 +1,4 @@
-### Meeting Minutes 1: March 1, 2023
+### Date: March 1, 2023
 
 ## Attendance
 
