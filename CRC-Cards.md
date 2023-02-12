@@ -10,6 +10,7 @@
 
 [CRC Card ver3](https://drive.google.com/file/d/1eY-OHaCCOPWdlAoActu7VIgVGGXdGC3Z/view?usp=sharing)
 
+#latest version
 ## Player
 ### Account:
 | Responsibilities | Collaborators |
