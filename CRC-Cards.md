@@ -184,10 +184,17 @@
 ### Search:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-|Display a list of players with searched username |search|
+|Display a list of players with searched username |ranking|
 |Press username in the list to view other Player’s profiles|View|
 | |player profile|
 
+### Ranking:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+|Display a list of players with searched username |search|
+|Press username in the list to view other Player’s profiles|View|
+|display a list of player usernames by their rank numbers |player profile|
+| ||
 
 ### player profile View:
 | Responsibilities | Collaborators|
