@@ -1,4 +1,4 @@
-[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
+## [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
 _We want a mobile application that allows us to hunt for the coolest QR codes that score the most points. Players will run around scanning QR codes, barcodes, etc. trying to find barcodes and QR codes that give them the most points._
 
