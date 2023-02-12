@@ -19,17 +19,17 @@ Members attending:
   - Jing and Steven are working on CRC cards
   - Everyone were a part of using and making the GitHub repository. CRC Cards are drafted with google files and drawn by EdrawMax
 
-Things to do:
+## Feedback
 - Product Backlog
-  - Add story pts (1, 2, 3, 5, 8} to estimate amt. of time of each task
+  - Add story pts (1, 2, 3, 5, 8) or (S, M, L, XL) to estimate amt. of time of each task
   - Add acceptance criteria for each task
   - Choose + assign tasks to be done for midway checkpt.
 - CRC Cards
   - make it editable 
   - make tables in GitHub
 - Storyboard/interface
-  - Interface == pages
-  - Storyboard == how pages connect to each other
+  - Interface is pages
+  - Storyboard is how pages connect to each other
 
 Weekly meetings on Monday at 3 pm
 
