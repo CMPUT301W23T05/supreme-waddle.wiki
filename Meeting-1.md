@@ -18,6 +18,19 @@ Members attending:
   - Franco and Suyeon are working on the backlog
   - Jing and Steven are working on CRC cards
   - Everyone were a part of using and making the GitHub repository. CRC Cards are drafted with google files and drawn by EdrawMax
+* Weekly meetings on Monday at 3 pm
+* For next week:
+  - get started on Project Part 3
+
+## Questions
+- Product Backlog
+  - How to do story pts?
+  - How to do description?
+- CRC Cards
+  - Proper format?
+- Storyboard/Interface
+  - Is hand drawn ok? Alternatives?
+  - Difference between interface & storyboard?
 
 ## Feedback
 - Product Backlog
@@ -30,8 +43,3 @@ Members attending:
 - Storyboard/interface
   - Interface is pages
   - Storyboard is how pages connect to each other
-
-Weekly meetings on Monday at 3 pm
-
-For next week:
- - get started on Project Part 3
