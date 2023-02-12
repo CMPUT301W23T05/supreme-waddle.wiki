@@ -25,14 +25,14 @@ _We want a mobile application that allows us to hunt for the coolest QR codes th
   - [team.txt](https://github.com/CMPUT301W23T05/supreme-waddle/blob/main/doc/team.txt)
 ### Part 2:
   - Product Backlog 
-    - Leads: Suyeon K, Franco B
+    - Leads: Sophia K, Franco B
     - [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
     - [Kanban board User Stories Tracker](https://github.com/orgs/CMPUT301W23T05/projects/5/views/3)
     - [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T05/projects/5/views/5)
   - (add) Interface + Storyboard - diagram app layout
     - Leads: Ahmed K, Aaron B
   - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
-    - Leads: Jing W, Qingqiu T
+    - Leads: Jing W, Steven T
   - [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1#feedback)
   - Tool use 
     - Everyone was a part of using and making the GitHub repository
