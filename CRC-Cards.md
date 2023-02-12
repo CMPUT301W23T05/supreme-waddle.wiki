@@ -10,3 +10,16 @@
 
 [CRC Card ver3](https://drive.google.com/file/d/1eY-OHaCCOPWdlAoActu7VIgVGGXdGC3Z/view?usp=sharing)
 
+## QR collector:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Scan QR codes| photo camera|
+| Record Geolocation(YES/NO)| geolocation|
+| Count numbers of QR code scanned| |
+| Add saved codes here|QR code|
+| |privacy|
+| |map|
+| |system|
+| |wallet|
+|------------|-----------|
+
