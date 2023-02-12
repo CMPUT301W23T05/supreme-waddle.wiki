@@ -20,6 +20,21 @@
 | Edit players' personal info |  |
 | | Total score  |
 
+### Username List:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| save all usernames created by players| system|
+| there should not be any repeated usernames|player profile|
+| |search|
+
+### Player List:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Display a list of players with searched username |player list|
+|View other Player’s profiles|View|
+| |search|
+| |player profile|
+
 
 ### Player list
 | Responsibilities | Collaborators |
@@ -125,21 +140,6 @@
 | Deicide what information the Player wants to show to other players in profile|Player profile|
 | |view|
 
-
-### Username List:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| save all usernames created by players| system|
-| there should not be any repeated usernames|player profile|
-| |search|
-
-### Player List:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| Display a list of players with searched username |player list|
-|View other Player’s profiles|View|
-| |search|
-| |player profile|
 
 ### View:
 | Responsibilities | Collaborators|
