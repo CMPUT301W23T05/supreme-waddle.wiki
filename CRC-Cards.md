@@ -37,14 +37,13 @@
 |  | Player profile  |
 |  | System |
 |  | Search |
-|  | Player list |
-|  | Player profile |
+
 
 ## QR
 ### QR code:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| Distinguish other scannable codes| Zebra and google libraries|
+| Distinguish other scannable codes|QR collector |
 |Human readable name|QR collector|
 | Record player's usernames have been scanned|username list|
 | Can be comment|text|
@@ -52,10 +51,7 @@
 | Has location information |geolocation|
 |Ask players whether they want to save codes|Privacy|
 |displayed on map|map|
-||Svae|
-||player profile|
-||phone camera|
-||QR collector|
+
 
 ### total score:
 | Responsibilities | Collaborators|
@@ -66,18 +62,16 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Scan QR codes | System |
-| Record Geolocation(YES/NO)  | Wallet  |
-| Count numbers of QR code scanned | Photo camera  |
-|  | Privacy |
+| Record Geolocation(YES/NO)  | Privacy |
+| Count numbers of QR code scanned | QR code  |
+| show nearby codes on map | Map |
 |  | Geolocation |
-|  | Map |
-|  | QR code |
 
 ### Phone Camera
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Add QR code to wallet | QR code  |
-| Scan a photo of the QR code  | Wallet  |
+| Scan a photo of the QR code  | phone camera|
 |  | QR collector  |
 |  | Photo |
 
@@ -92,12 +86,12 @@
 ### System
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Prompts QR collector for the photo of the object scanned | QR collector |
+| Prompts QR collector for the photo of the object scanned | system |
 | Tell the user score of the QR code | QR code scorer |
 | Add QR score from scorer to total score | total score |
-| Records hash of QR code | map |
-| Save picture or not | Geolocation  |
-| get geolocation info |  |
+| Records hash of QR code | QR collector|
+| Save picture or not |privacy |
+| get geolocation info | Geolocation|
 
 ### Text:
 | Responsibilities | Collaborators|
@@ -110,9 +104,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Be able to let users go back to the login screen and log into their accounts |Login|
-| Be able to let new players sign up for their new accounts and add new registered usernames|Username list|
 |create a new player profile for a newly registered player |player profile|
-|add new registered password |passwords list|
 |create a new account for a newly registered player |account|
 |Be able to let players log in as guests|Guest|
 |Be able to let the user input their information to complete the register|Text|
@@ -134,9 +126,6 @@
 | no large avatar from user profile saved online|Photo|
 | no large map picture save online|Map|
 | check whether the Player wants to save the user name for the next login|system|
-| |passwords list|
-| |Username list|
-||Wallet|
 
 ### Privacy:
 | Responsibilities | Collaborators|
