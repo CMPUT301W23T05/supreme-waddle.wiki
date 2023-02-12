@@ -3,12 +3,12 @@
 ## Attendance
 
 Members attending:
-- [] Steven
-- [] Jing
-- [] Ahmed
-- [] Franco
-- [] Suyeon 
-- [] Aaron
+- [ ] Steven
+- [ ] Jing
+- [ ] Ahmed
+- [ ] Franco
+- [ ] Suyeon 
+- [ ] Aaron
 
 ## Takeaways
 
