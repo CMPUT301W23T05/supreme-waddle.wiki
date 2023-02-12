@@ -1,6 +1,6 @@
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
-// insert project description here
+_We want a mobile application that allows us to hunt for the coolest QR codes that score the most points. Players will run around scanning QR codes, barcodes, etc. trying to find barcodes and QR codes that give them the most points._
 
 ## Members:
 | CCID  | Github Username|
