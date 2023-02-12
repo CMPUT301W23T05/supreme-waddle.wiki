@@ -14,6 +14,7 @@
 
 ## Meetings
 * [Meeting 1](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1)
+* [Meeting 2](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-2)
 
 ## Project Milestones
 * Part 1: 
