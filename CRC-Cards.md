@@ -28,7 +28,7 @@
 | no large Photo saved online| Phone Camera|
 | no large avatar from user profile saved online|Photo|
 | no large map picture save online|Map|
-| check whether the player wants to save the user name for the next login|login|
+| check whether the player wants to save the user name for the next login|system|
 | |passwords list|
 | |Username list|
 ||Wallet|
@@ -38,6 +38,17 @@
 | ------------- | ------------- |
 | Track points collected by QR collector | QR collector|
 
+## Sign up:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Be able to let users go back to the login screen and log into their accounts |Login|
+| Be able to let new players sign up for their new accounts and add new registered usernames|Username list|
+|create a new player profile for a newly registered player |player profile|
+|add new registered password |passwords list|
+|create a new account for a newly registered player |account|
+|Be able to let players log in as guests|Guest|
+|Be able to let the user input their information to complete the register|Text|
+
 ## Remember me:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
@@ -46,6 +57,65 @@
 | |player profile|
 | |passwords list|
 | |Username list|
+
+## Privacy:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Deicide whether record QR code| QR collector|
+| Deicide wether record geolocation| geolocation|
+| Deicide what information the player wants to show to other players in profile|Player profile|
+| |view|
+
+## QR code:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Distinguish other scannable codes| Zebra and google libraries|
+|Human readable name|QR collector|
+| Record player's usernames have been scanned|username list|
+| Can be comment|text|
+| Display unique visual code|view|
+| Has location information |geolocation|
+|Ask players whether they want to save codes|Privacy|
+|displayed on map|map|
+||Svae|
+||player profile|
+||phone camera|
+||QR collector|
+
+## Text:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| for comment in QR codes | QR Code|
+| for registering players input their info | sign up|
+
+## Photo:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| display scanned QR code| QR collector|
+| Access from camera| Phone Camera|
+| |system|
+
+## Username List:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| save all usernames created by players| system|
+| |player profile|
+| |search|
+
+## Player List:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Display a list of players with related usernames | system|
+|View other player’s profiles|View|
+| |search|
+| |player profile|
+
+## View:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+| Display basic info owner permitted to show | player profile|
+| |search|
+
 
 
 
