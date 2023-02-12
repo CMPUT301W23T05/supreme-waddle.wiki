@@ -15,10 +15,9 @@
 | ------------- | ------------- |
 | Scan QR codes| photo camera|
 | Record Geolocation(YES/NO)| geolocation|
-| Count numbers of QR code scanned| |
+| Count numbers of QR code scanned|system|
 | Add saved codes here|QR code|
 | |privacy|
 | |map|
-| |system|
 | |wallet|
 
