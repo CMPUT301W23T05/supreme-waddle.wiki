@@ -14,10 +14,10 @@
 ### Player Profile 
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Player can choose what info they wanna show| QR collector |
+| Players can choose what info they want to show| QR collector |
 | Show Unique username | Account |
 | Display Contact information | Username list |
-| Edit palyers'personal info | Passwords list |
+| Edit players personal info | Passwords list |
 | | Total score  |
 
 
@@ -25,14 +25,14 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Display a list of players with related username | Player profile |
-| View other player’s profile  | Account |
+| View other Player’s profiles | Account |
 |  | Search |
 |  | View |
 
 ### Username list
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| save all usernames have created by players | Account  |
+| save all usernames created by players | Account  |
 |   | Privacy |
 |  | Player profile  |
 |  | System |
@@ -84,7 +84,7 @@
 ### QR code scorer
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Calculate the score of the QR cdoe | QR collector  |
+| Calculate the score of the QR code | QR collector  |
 |   | System  |
 
 
@@ -93,28 +93,19 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Prompts QR collector for the photo of the object scanned | QR collector |
-| Tell the user score of QR code | QR code scorer |
+| Tell the user score of the QR code | QR code scorer |
 | Add QR score from scorer to total score | total score |
 | Records hash of QR code | map |
 | Save picture or not | Geolocation  |
 | get geolocation info |  |
 
-## Text:
+### Text:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | for comment in QR codes | QR Code|
-| for registering players input their info | sign up|
+| for registering players, input their info | sign up|
 
-## QR collector:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| Scan QR codes| photo camera|
-| Record Geolocation(YES/NO)| geolocation|
-| Count numbers of QR code scanned|system|
-| Add saved codes here|QR code|
-| |privacy|
-| |map|
-| |wallet|
+
 ### Sign up:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
@@ -142,7 +133,7 @@
 | no large Photo saved online| Phone Camera|
 | no large avatar from user profile saved online|Photo|
 | no large map picture save online|Map|
-| check whether the player wants to save the user name for the next login|system|
+| check whether the Player wants to save the user name for the next login|system|
 | |passwords list|
 | |Username list|
 ||Wallet|
@@ -152,7 +143,7 @@
 | ------------- | ------------- |
 | Deicide whether record QR code| QR collector|
 | Deicide wether record geolocation| geolocation|
-| Deicide what information the player wants to show to other players in profile|Player profile|
+| Deicide what information the Player wants to show to other players in profile|Player profile|
 | |view|
 
 ### Photo:
@@ -173,7 +164,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Display a list of players with related usernames | system|
-|View other player’s profiles|View|
+|View other Player’s profiles|View|
 | |search|
 | |player profile|
 
