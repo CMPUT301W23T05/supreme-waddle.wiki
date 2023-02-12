@@ -44,7 +44,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Distinguish other scannable codes|QR collector |
-|Human readable name|QR collector|
+|Human readable name|text|
 | Record player's usernames have been scanned|username list|
 | Can be comment|text|
 | Display unique visual code|view|
