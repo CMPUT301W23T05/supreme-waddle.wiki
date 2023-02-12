@@ -1,4 +1,4 @@
-### Meeting Minutes 1: February 15, 2023
+### Date: February 15, 2023
 
 ## Attendance
 
