@@ -188,7 +188,7 @@
 | |player profile|
 
 
-###player profile View:
+### player profile View:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Display basic info owner permitted to show | player profile|
