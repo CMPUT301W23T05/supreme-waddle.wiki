@@ -21,9 +21,9 @@
 * [Meeting 6 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-6)
 
 ## Project Milestones
-* Part 1: 
+### Part 1: 
   - [team.txt](https://github.com/CMPUT301W23T05/supreme-waddle/blob/main/doc/team.txt)
-* Part 2:
+### Part 2:
   - Product Backlog 
     - [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
     - [Kanban board User Stories Tracker](https://github.com/orgs/CMPUT301W23T05/projects/5/views/3)
@@ -32,8 +32,6 @@
   - (add) Storyboard - diagram app layout
   - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
   - Tool use: Everyone was a part of using and making the GitHub repository. CRC Cards are drafted with google files and drawn by EdrawMax
-
-
-* Part 3:
-
+### Part 3:
+### Part 4:
 
