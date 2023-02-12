@@ -17,7 +17,7 @@
 | Players can choose what info they want to show| QR collector |
 | Show Unique username | Account |
 | Display Contact information | Username list |
-| Edit players personal info | Passwords list |
+| Edit players' personal info |  |
 | | Total score  |
 
 
@@ -25,17 +25,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Display a list of players with related username | Player profile |
-| View other Player’s profiles | Account |
-|  | Search |
-|  | View |
-
-### Username list
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| save all usernames created by players | Account  |
-|   | Privacy |
-|  | Player profile  |
-|  | System |
+| View other Player’s profiles | View |
 |  | Search |
 
 
@@ -43,14 +33,14 @@
 ### QR code:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| Distinguish other scannable codes|QR collector |
-|Human readable name|text|
+| Distinguish other scannable codes|QR collector|
+|unique and human-readable name|text|
 | Record player's usernames have been scanned|username list|
-| Can be comment|text|
 | Display unique visual code|view|
 | Has location information |geolocation|
-|Ask players whether they want to save codes|Privacy|
-|displayed on map|map|
+|Ask players whether they want to save codes||
+|displayed on map||
+|Can be comment||
 
 
 ### total score:
@@ -70,24 +60,24 @@
 ### Phone Camera
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Add QR code to wallet | QR code  |
+| Add QR code to wallet | wallet |
 | Scan a photo of the QR code  | phone camera|
 |  | QR collector  |
-|  | Photo |
+|  | QR code|
 
-### QR code scorer
-| Responsibilities | Collaborators |
+### Photo:
+| Responsibilities | Collaborators|
 | ------------- | ------------- |
-| Calculate the score of the QR code | QR collector  |
-|   | System  |
-
+| display scanned QR code| QR collector|
+| Access from camera| Phone Camera|
+| |system|
 
 ## System
 ### System
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Prompts QR collector for the photo of the object scanned | system |
-| Tell the user score of the QR code | QR code scorer |
+| Tell the user score of the QR code |QR code|
 | Add QR score from scorer to total score | total score |
 | Records hash of QR code | QR collector|
 | Save picture or not |privacy |
@@ -113,7 +103,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Be able to remember players' usernames and passwords, so players don't have to log in with passwords every time | system|
-| |account|
+| skip login and get into account directly|account|
 | |player profile|
 | |passwords list|
 | |Username list|
@@ -135,24 +125,18 @@
 | Deicide what information the Player wants to show to other players in profile|Player profile|
 | |view|
 
-### Photo:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| display scanned QR code| QR collector|
-| Access from camera| Phone Camera|
-| |system|
 
 ### Username List:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | save all usernames created by players| system|
-| |player profile|
+| there should not be any repeated usernames|player profile|
 | |search|
 
 ### Player List:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| Display a list of players with related usernames | system|
+| Display a list of players with searched username |player list|
 |View other Player’s profiles|View|
 | |search|
 | |player profile|
