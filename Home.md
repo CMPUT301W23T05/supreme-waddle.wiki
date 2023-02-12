@@ -17,7 +17,7 @@
 
 ## Project Milestones
 * Part 1: 
-  - add team.txt
+  - [team.txt](https://github.com/CMPUT301W23T05/supreme-waddle/blob/main/doc/team.txt)
 * Part 2:
   - Product Backlog 
     - [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
