@@ -24,7 +24,7 @@ _We want a mobile application that allows us to hunt for the coolest QR codes th
 ### Part 1: 
   - [team.txt](https://github.com/CMPUT301W23T05/supreme-waddle/blob/main/doc/team.txt)
 ### Part 2:
-_**  - NOTE: A large percentage of the work was transferred from a different repository by the same person (Franco Bonilla), so it may show up as Franco's work, but the work was divided equally**_
+_**NOTE: A large percentage of the work was transferred from a different repository by the same person (Franco Bonilla), so it may show up as Franco's work, but the work was divided equally**_
   - Product Backlog 
     - Leads: Sophia K, Franco B
     - [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
