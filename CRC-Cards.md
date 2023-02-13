@@ -22,8 +22,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Players can choose what info they want to show| QR collector |
-| Display Unique username | Home|
-| Display Contact information | Username list |
+| Display basic info like Unique username and Contact information| Home|
 | Edit players' info by using the Edit button|  |
 |display the home button, which lets players go back to their wallet|   |
 
@@ -79,7 +78,6 @@
 | ------------- | ------------- |
 | Prompts QR collector for the photo of the object scanned | system |
 | Tell the user score of the QR code |QR code|
-| Add QR score from scorer to total score | total score |
 | Records hash of QR code | QR collector|
 | get geolocation info | Geolocation|
 
@@ -125,7 +123,7 @@
 | ------------- | ------------- |
 |Login button Be able to let users log into their accounts by inputting usernames and passwords|Home|
 |Remember check box can remember players' usernames and passwords, so players don't have to log in with passwords every time |player profile|
-|sign up button can let new players sign up for their new accounts|sign up|
+|sign up button can let new players sign up for their new homes|sign up|
 |guest button be able to let players log in as guests|Guest|
 ||Text|
 
@@ -133,7 +131,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Be able to remember players' usernames and passwords, so players don't have to log in with passwords every time | system|
-| skip login and get into account directly|Home|
+| skip login and get into Home directly|Home|
 | |player profile|
 | |passwords list|
 | |Username list|
