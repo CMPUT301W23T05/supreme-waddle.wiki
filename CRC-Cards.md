@@ -79,7 +79,6 @@
 | Prompts QR collector for the photo of the object scanned | system |
 | Tell the user score of the QR code |QR code|
 | Records hash of QR code | QR collector|
-| get geolocation info | Geolocation|
 | get geolocation info | Hash Generator |
 
 ### Hash Generator
