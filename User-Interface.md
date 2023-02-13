@@ -12,11 +12,11 @@
 
 ## STORY BOARD (APP FLOW)
 
-![image](https://user-images.githubusercontent.com/90492963/218463765-eb3f3742-1f58-46ab-ab99-3b0e62debb5a.png)
+![image](https://user-images.githubusercontent.com/90492963/218570909-a1638eae-105f-4b4e-abfa-96116e334198.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218464649-56353f2b-4fca-4ed5-a435-23468b51e8ba.png)
+![image](https://user-images.githubusercontent.com/90492963/218570995-8058877e-01ce-46f4-8486-2903d1a3ea79.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218469161-0ccb9bb4-575d-4eb7-8e7a-e9e4bf83ceb7.png)
+![image](https://user-images.githubusercontent.com/90492963/218571229-3f922b6e-bb91-4aae-b523-624d5d6e3169.png)
 
 
 
