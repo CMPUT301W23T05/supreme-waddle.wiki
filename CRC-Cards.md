@@ -164,7 +164,7 @@
 | ------------- | ------------- |
 |Display a list of players with searched username |ranking|
 |Press username in the list to view other Player’s profiles|View|
-| |player profile|
+|Display a list of codes with searched code names|player profile|
 
 ### Ranking:
 | Responsibilities | Collaborators|
