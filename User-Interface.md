@@ -10,4 +10,6 @@
 
 ![image](https://user-images.githubusercontent.com/90492963/218442854-3795abcb-9678-4c0f-9d91-3de9d1dc8b5e.png)
 
+## STORY BOARD (APP FLOW)
+
 
