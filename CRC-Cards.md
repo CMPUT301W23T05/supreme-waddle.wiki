@@ -45,15 +45,16 @@
 ### QR code:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| Distinguish other scannable codes|QR collector|
 |unique and human-readable name|text|
-| Record player's usernames have been scanned|username list|
-|View the image by pressing the view image button|view|
+|Record player's usernames have been scanned|username list|
+|View the image or text by pressing the view image or text button|view|
 |Has location information |geolocation|
-|Ask players whether they want to hash it and a picture of the location||
-|Can be comment||
-|View the comments by pressing the view text button||
-|Can be deleted by pressing the delete button||
+|Can be deleted by pressing the delete button|comment|
+
+### comment:
+| Responsibilities | Collaborators|
+|Can be commented on by pressing the comment button|QR code|
+|press add comment button to confirm adding comments||
 
 ### total score:
 | Responsibilities | Collaborators|
@@ -80,6 +81,7 @@
 | Tell the user score of the QR code |QR code|
 | Records hash of QR code | QR collector|
 | get geolocation info | Hash Generator |
+|Ask players whether they want to hash it and a picture of the location||
 
 ### Hash Generator
 | Responsibilities | Collaborators |
@@ -100,7 +102,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | for comment in QR codes | QR Code|
-| for registering players, input their info | sign up|
+|for registering players, input their info | sign up|
 |for searching other players|search|
 
 ### Map:
