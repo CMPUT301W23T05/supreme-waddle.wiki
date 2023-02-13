@@ -80,6 +80,13 @@
 | Tell the user score of the QR code |QR code|
 | Records hash of QR code | QR collector|
 | get geolocation info | Geolocation|
+| get geolocation info | Hash Generator |
+
+## Hash Generator
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| producing the hash of QR code and gives it to system | system |
+| draws the hash of the QR code |QR code|
 
 
 ### Phone Camera
