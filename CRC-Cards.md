@@ -82,10 +82,10 @@
 | get geolocation info | Geolocation|
 | get geolocation info | Hash Generator |
 
-## Hash Generator
+### Hash Generator
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| producing the hash of QR code and gives it to system | system |
+| producing the hash of the QR code and giving it to the system | system |
 | draws the hash of the QR code |QR code|
 
 
