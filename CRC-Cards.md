@@ -15,27 +15,29 @@
 | ------------- | ------------- |
 | Count numbers of QR code scanned | QR code  |
 | Contain QR codes| QR code |
+|display total score|total score|
+|dispaly highest and lowest score||
 
 ### Player Profile 
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Players can choose what info they want to show| QR collector |
-| Display Unique username | Account |
+| Display Unique username | Home|
 | Display Contact information | Username list |
-| Edit players' personal info by using the Edit button|  |
-|display the home button, which lets players back to the wallet| Total score  |
+| Edit players' info by using the Edit button|  |
+|display the home button, which lets players go back to their wallet|   |
 
 ### Username List:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| save all usernames created by players| system|
+| save all usernames created by players in the database| system|
 | there should not be any repeated usernames|player profile|
 | |search|
 
 ### Password List:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| save all passwords created by players| system|
+| save all passwords created by players in the database| system|
 | there should not be any repeated passwords |player profile|
 |cannot be accessed by other players |privacy|
 
@@ -101,7 +103,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Show nearby codes and their scores | QR Code|
-|display the home button, which lets players go back to their wallet|account|
+|display the home button, which lets players go back to their wallet|Home|
 
 ### Geolocation:
 | Responsibilities | Collaborators|
@@ -116,12 +118,12 @@
 |create a new player profile for a newly registered player |player profile|
 |create a new account for a newly registered player |account|
 |Be able to let players log in as guests|Guest|
-|Be able to let the user input their information to complete the register|Text|
+|Be able to allow the user to input their information to complete the register|Text|
 
 ### Login:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-|Login button Be able to let users log into their accounts by inputting usernames and passwords|account|
+|Login button Be able to let users log into their accounts by inputting usernames and passwords|Home|
 |Remember check box can remember players' usernames and passwords, so players don't have to log in with passwords every time |player profile|
 |sign up button can let new players sign up for their new accounts|sign up|
 |guest button be able to let players log in as guests|Guest|
@@ -131,7 +133,7 @@
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | Be able to remember players' usernames and passwords, so players don't have to log in with passwords every time | system|
-| skip login and get into account directly|account|
+| skip login and get into account directly|Home|
 | |player profile|
 | |passwords list|
 | |Username list|
@@ -141,17 +143,17 @@
 | ------------- | ------------- |
 | no large QR code save online| QR collector|
 | no large Photo saved online| Phone Camera|
-| no large avatar from user profile saved online|Photo|
-| check whether the Player wants to save the username and passwords for the next login|system|
+| no large avatar from user profile saved online|system|
+| check whether the Player wants to keep the username and passwords for the next login||
 
 ### Privacy:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 | ask players whether they want to keep the QR code| QR collector|
-| ask players whether they want to record geolocation| geolocation|
+| ask players if they wish to record geolocation| geolocation|
 | ask players what information they want to show to other players in their profile|Player profile|
-|ask if they want to record a picture of the location|view|
-| ||
+|ask if they're going to record a picture of the location|view|
+
 
 ### Search:
 | Responsibilities | Collaborators|
