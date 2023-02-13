@@ -169,13 +169,18 @@
 |Press username in the list to view other Player’s profiles|View|
 |Display a list of codes with searched code names|player profile|
 
-### Ranking:
+### Player Ranking:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 |Display a list of players with searched username |search|
 |Press username in the list to view other Player’s profiles|View|
-|display a list of player usernames by their rank numbers |player profile|
-| ||
+|display a list of player usernames by their rank numbers with total QR code scores|player profile|
+
+### QR code Ranking:
+| Responsibilities | Collaborators|
+| ------------- | ------------- |
+|Display a list of codes with their scores|search|
+|Press the QR code in the list to view their details|View|
 
 ### player profile View:
 | Responsibilities | Collaborators|
