@@ -53,6 +53,7 @@
 
 ### comment:
 | Responsibilities | Collaborators|
+| ------------- | ------------- |
 |Can be commented on by pressing the comment button|QR code|
 |press add comment button to confirm adding comments||
 
