@@ -1,18 +1,8 @@
 # QR Hunter
 
-![](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
-
-[CRC Card ver6](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
-
-[CRC Card ver5](https://drive.google.com/file/d/1jHYkK4uBD-V1cBbS62dPf8OWc_wNuakY/view?usp=sharing)
-
-[CRC Card ver2](https://drive.google.com/file/d/1WksBta1elxdS6N-yzldAxZNcEtSML44K/view?usp=share_link)
-
-[CRC Card ver3](https://drive.google.com/file/d/1eY-OHaCCOPWdlAoActu7VIgVGGXdGC3Z/view?usp=sharing)
-
 #latest version
 ## Player
-### Account:
+### Home:
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | show QR codes in wallet| QR collector |
@@ -23,6 +13,7 @@
 ### Wallet:
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
+| Count numbers of QR code scanned | QR code  |
 | Contain QR codes| QR code |
 
 ### Player Profile 
@@ -57,14 +48,11 @@
 |unique and human-readable name|text|
 | Record player's usernames have been scanned|username list|
 |View the image by pressing the view image button|view|
-| Has location information |geolocation|
-|Ask players whether they want to save codes||
-|displayed on nearby areas on the map||
+|Has location information |geolocation|
+|Ask players whether they want to hash it and a picture of the location||
 |Can be comment||
 |View the comments by pressing the view text button||
 |Can be deleted by pressing the delete button||
-
-
 
 ### total score:
 | Responsibilities | Collaborators|
@@ -79,10 +67,8 @@
 ### QR collector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Scan QR codes | System |
-| Record Geolocation(YES/NO)  | Privacy |
-| Count numbers of QR code scanned | QR code  |
-| show nearby codes on map | Map |
+| Add QR code to wallet | wallet |
+| ask to record geolocation | Privacy |
 |  | Geolocation |
 
 ## System
@@ -95,19 +81,12 @@
 | Records hash of QR code | QR collector|
 | get geolocation info | Geolocation|
 
-### Photo:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| display scanned QR code| QR collector|
-| Access from camera| Phone Camera|
-| |system|
 
 ### Phone Camera
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Add QR code to wallet | wallet |
 | Scan a photo of the QR code  | phone camera|
-| Save picture or not |privacy |
+| Get picture location|privacy |
 |  | QR collector  |
 |  | QR code|
 
@@ -116,6 +95,7 @@
 | ------------- | ------------- |
 | for comment in QR codes | QR Code|
 | for registering players, input their info | sign up|
+|for searching other players|search|
 
 ### Map:
 | Responsibilities | Collaborators|
@@ -128,14 +108,6 @@
 | ------------- | ------------- |
 | track/save the location of the photo scanned  | QR Code|
 
-
-### Album:
-| Responsibilities | Collaborators|
-| ------------- | ------------- |
-| Provide pictures for avatar | photo|
-|  |phone camera|
-|  |system|
-|  |player profile|
 
 ### Sign up:
 | Responsibilities | Collaborators|
@@ -170,16 +142,16 @@
 | no large QR code save online| QR collector|
 | no large Photo saved online| Phone Camera|
 | no large avatar from user profile saved online|Photo|
-| no large map picture save online|Map|
 | check whether the Player wants to save the username and passwords for the next login|system|
 
 ### Privacy:
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
-| ask players whether they want to record QR code| QR collector|
+| ask players whether they want to keep the QR code| QR collector|
 | ask players whether they want to record geolocation| geolocation|
 | ask players what information they want to show to other players in their profile|Player profile|
-| |view|
+|ask if they want to record a picture of the location|view|
+| ||
 
 ### Search:
 | Responsibilities | Collaborators|
@@ -203,5 +175,15 @@
 | |search|
 
 
+#previous version
 
+![](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
+
+[CRC Card ver6](https://drive.google.com/file/d/1pn2MEdkqn5Mg7ALRwqPi9FuGlBdU3ok8/view?usp=sharing)
+
+[CRC Card ver5](https://drive.google.com/file/d/1jHYkK4uBD-V1cBbS62dPf8OWc_wNuakY/view?usp=sharing)
+
+[CRC Card ver2](https://drive.google.com/file/d/1WksBta1elxdS6N-yzldAxZNcEtSML44K/view?usp=share_link)
+
+[CRC Card ver3](https://drive.google.com/file/d/1eY-OHaCCOPWdlAoActu7VIgVGGXdGC3Z/view?usp=sharing)
 
