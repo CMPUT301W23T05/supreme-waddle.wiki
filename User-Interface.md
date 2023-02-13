@@ -14,10 +14,7 @@
 
 ![image](https://user-images.githubusercontent.com/90492963/218463765-eb3f3742-1f58-46ab-ab99-3b0e62debb5a.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218463664-c390d286-12b7-4748-a98f-4662ed3d41a0.png)
-
-![image](https://user-images.githubusercontent.com/90492963/218463811-2957ff09-e6ff-4cb0-a188-56fc82f02612.png)
-
+![image](https://user-images.githubusercontent.com/90492963/218464649-56353f2b-4fca-4ed5-a435-23468b51e8ba.png)
 
 
 
