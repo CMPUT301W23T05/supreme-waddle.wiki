@@ -1,10 +1,10 @@
 ## SCREEN MOCKUPS
 
-![image](https://user-images.githubusercontent.com/90492963/218442553-460ad2e2-e565-4872-995e-1dc7f666f662.png)
+![image](https://user-images.githubusercontent.com/90492963/218576289-cc3b6dfc-9210-4187-9bd6-4080272ce69b.png)
 
 ![image](https://user-images.githubusercontent.com/90492963/218442617-d404d293-026c-47a3-a514-fdccf9a563ae.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218442716-d277ca30-211a-4b51-91a5-e20c412f7064.png)
+![image](https://user-images.githubusercontent.com/90492963/218574432-4f699944-2443-4433-ad1b-6d87c4f49bb7.png)
 
 ![image](https://user-images.githubusercontent.com/90492963/218442784-e140a0a1-c0c0-486d-9748-42eeafeeadc4.png)
 
@@ -12,11 +12,11 @@
 
 ## STORY BOARD (APP FLOW)
 
-![image](https://user-images.githubusercontent.com/90492963/218570909-a1638eae-105f-4b4e-abfa-96116e334198.png)
+![image](https://user-images.githubusercontent.com/90492963/218576727-bf6ea81f-5a68-475f-b087-3a374507067a.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218570995-8058877e-01ce-46f4-8486-2903d1a3ea79.png)
+![image](https://user-images.githubusercontent.com/90492963/218576995-8c3f02b2-6a14-46d4-a804-1727a41f99f8.png)
 
-![image](https://user-images.githubusercontent.com/90492963/218571229-3f922b6e-bb91-4aae-b523-624d5d6e3169.png)
+![image](https://user-images.githubusercontent.com/90492963/218577077-50454199-7a11-469c-a8cd-eb2e1a798b9c.png)
 
 
 
