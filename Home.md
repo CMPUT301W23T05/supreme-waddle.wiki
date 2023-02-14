@@ -13,7 +13,7 @@ _We want a mobile application that allows us to hunt for the coolest QR codes th
 | fgbonill  | toBFrank  |
 
 ## Meetings
-* [Meeting 1 - Done!](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1)
+* [Meeting 1 - Done!](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1:-minutes-10)
 * [Meeting 2 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-2)
 * [Meeting 3 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-3)
 * [Meeting 4 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
