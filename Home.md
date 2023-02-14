@@ -34,7 +34,7 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
     - Leads: Ahmed K, Aaron B
   - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/CRC-Cards)
     - Leads: Jing W, Steven T
-  - [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1#feedback)
+  - [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1:-minutes-10#feedback)
   - Tool use 
     - Everyone was a part of using and making the GitHub repository
     - CRC Cards are drafted with google files and drawn by EdrawMax
