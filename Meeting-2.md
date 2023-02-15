@@ -11,9 +11,9 @@ Members attending:
 - [ ] Aaron
 
 ## Takeaways
-_What did I do?_
-_What am I going to do?_
-_What is blocking me?_
+_What did I do?_\n
+_What am I going to do?_\n
+_What is blocking me?_\n
 
 
 ## Questions
