@@ -24,3 +24,7 @@ Members attending:
   - "As a player, I want an estimate of my ranking for the highest scoring unique QR code." [US 07.02.01]
 
 ## Feedback
+  - "As a player, I want an estimate of my ranking for the highest scoring unique QR code." [US 07.02.01]
+    ANSWER
+    - Estimate of ranking is sort of like the QR code rarity
+    - 
