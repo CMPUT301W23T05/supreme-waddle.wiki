@@ -17,3 +17,6 @@ Members attending:
 
 
 ## Feedback
+- Move around user stories so that there is no waiting for others to finish their user stories
+- Do the stories that are the most needed ASAP
+- 
