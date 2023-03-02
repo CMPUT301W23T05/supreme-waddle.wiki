@@ -27,3 +27,4 @@ Members attending:
   - Scribe
   - Testing manager (writes tests!!)
   - SCRUM master (meeting lead)
+- Update everthing else after coding
