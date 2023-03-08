@@ -3,12 +3,12 @@
 ## Attendance
 
 Members attending:
-- [X] Steven
-- [X] Jing
-- [X] Ahmed
-- [X] Franco
-- [X] Suyeon 
-- [X] Aaron
+- [] Steven
+- [] Jing
+- [] Ahmed
+- [] Franco
+- [] Suyeon 
+- [] Aaron
 
 # What Have I Done:
 ## Steven
