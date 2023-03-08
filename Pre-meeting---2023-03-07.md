@@ -13,7 +13,8 @@
 ## Ahmed
 - Set up our database for app
 ## Jing
-- []
+- finished searching for matching profile name and score
+- Almost done player profile  
 ## Sophia
 - Finished the function for generating human-readable names
 ## Aaron
@@ -31,7 +32,8 @@
 - Geolocation storing
 - Photo storing
 ## Jing
-- []
+- receive and save contact info from the registration page
+- Add people button to community page
 ## Sophia
 - Change code to get hash
 ## Aaron
