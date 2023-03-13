@@ -10,6 +10,22 @@ Members attending:
 - [ ] Suyeon 
 - [ ] Aaron
 
+## Sprint Planning 
+- Qingqiu Tan(Steven)
+- Aaron
+- Jing
+- Franco
+- Ahmed 
+- Suyeon 
+
+## Reviews
+- Qingqiu Tan(Steven)
+- Aaron
+- Jing
+- Franco
+- Ahmed 
+- Suyeon 
+
 ## Takeaways
 
 
