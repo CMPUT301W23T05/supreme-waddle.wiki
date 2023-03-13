@@ -50,7 +50,7 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
 - [PART 3 UML](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
 - [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
 - Tool use 
-  - UML Diagram,App Mockup and App Flow is drafted with google files and drawn by EdrawMax
+  - UML Diagram,App Mockup and App Flow are drafted with google files and drawn by EdrawMax
   - Product Backlog: All components done in Github as a Project
 
 
