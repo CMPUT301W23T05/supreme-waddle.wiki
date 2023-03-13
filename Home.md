@@ -47,7 +47,7 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
     - [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T05/projects/5/views/5)
 - [Interface and Storyboard](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/PART-2-:-User-Interface)
 - [PART 3 UML](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
-- [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-1:-minutes-10#feedback)
+- [Addressing feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
 - Tool use 
   - UML Diagram is drafted with google files and drawn by EdrawMax
   - Product Backlog: All components done in Github as a Project
