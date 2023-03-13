@@ -43,7 +43,8 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
 ### Part 3:
 [part 3 UML](https://drive.google.com/file/d/1J5bfKEbrPm1fQ8ZTDTTPS7UtRzY9kiWT/view?usp=sharing)
 
-[PART 3 UMLLLL] (https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
+
+[part 3 UMLLLL](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
 
 ### Part 4:
 
