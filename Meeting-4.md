@@ -11,7 +11,6 @@ Members attending:
 ## Sprint Planning 
 - Steven
   - Delete code
-  - help Ahmed through QR code info to database after scanning
 - Franco
   - Finish see others codes
   - Start search for other players
