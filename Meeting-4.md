@@ -9,20 +9,45 @@ Members attending:
 - [X] Suyeon 
 - [X] Aaron
 ## Sprint Planning 
-- Qingqiu Tan(Steven)
-- Aaron
-- Jing
+- Steven
+  - Delete code
 - Franco
-- Ahmed 
-- Suyeon 
+  - Finish see others codes
+  - Start search for other players
+- Ahmed
+  - Hash code
+  - Geolocation storing
+  - Photo storing
+- Jing
+  - receive and save contact info from the registration page
+  - Add people button to community page
+- Sophia
+  - Change code to get hash
+- Aaron
+  - Show nearby codes
 
 ## Reviews
 - Qingqiu Tan(Steven)
+  - Finished scanning part
+   - Fixed orientation of camera
+  - Returned random string to wallet
+  - Location permission (sort of)
+  - Location getting (sort of)
 - Aaron
+  - Created layout for personal library
+  - at present, just placeholders (no access to info yet)
 - Jing
+  - finished searching for matching profile name and score
+  - Almost done player profile  
 - Franco
-- Ahmed 
+  - 70% of US 02.03.01 - Seeing other players' codes
+  - Make the fragment for seeing their library
+  - Made the list
+  - Need to to the functionality
+- Ahmed
+  - Set up our database for app
 - Suyeon 
+  - Finished the function for generating human-readable names
 
 
 ## Takeaways
