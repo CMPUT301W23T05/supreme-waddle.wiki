@@ -8,7 +8,7 @@ Members attending:
 - [X] Franco
 - [X] Suyeon 
 - [X] Aaron
-##Sprint Planning 
+## Sprint Planning 
 -Qingqiu Tan(Steven)
 -Aaron
 -Jing
@@ -16,7 +16,7 @@ Members attending:
 -Ahmed 
 -Suyeon 
 
-##Reviews
+## Reviews
 -Qingqiu Tan(Steven)
 -Aaron
 -Jing
