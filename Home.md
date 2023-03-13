@@ -41,7 +41,7 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
     - CRC Cards are drafted with google files and drawn by EdrawMax
     - Product Backlog: All components done in Github as a Project
 ### Part 3:
-[part 3 UMLLLL](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
+[PART 3 UML](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
 
 ### Part 4:
 
