@@ -1,5 +1,5 @@
 ## SCREEN MOCKUPS
-![Home Page](https://drive.google.com/file/d/1ZmabzXwl8RKR7MIQ-0c0JN2YPBTnQg_y/view?usp=sharing)
+![Home Page](https://www.linkpicture.com/view.php?img=LPic640eb36c69139983479361)
 
 ## STORY BOARD (APP FLOW)
 
