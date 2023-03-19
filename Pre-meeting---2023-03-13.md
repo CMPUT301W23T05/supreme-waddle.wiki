@@ -1,0 +1,23 @@
+- Last-minute discussion on part 3:
+  - Setting up tests
+- Demo roles:
+  - Franco
+    - Home Fragment
+      - Search for players
+      - See leaderboard
+      - See others codes (button in home page)
+  - Aaron
+    - Map
+    - Nearby codes
+    - Library
+  - Ahmed
+    - Database
+    - Hashing
+    - Scoring
+  - Steven
+    - Scanning pg
+    - Delete button on cards in library
+  - Sophia
+    - Human-readable name
+  - Jing
+    - User profile
