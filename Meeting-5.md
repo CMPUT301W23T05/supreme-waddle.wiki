@@ -12,7 +12,7 @@ Members attending:
 
 ## Feedback
 **Branch name** 
-It should be functional name instead of user story 
+- It should be functional name instead of user story 
 
 **Backlog**
 Need more columns!
