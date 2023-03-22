@@ -11,6 +11,9 @@ Members attending:
 - [X] Aaron
 
 ## Feedback
+**Sign up page**
+- Don't spend time on this much 
+
 **Branch name** 
 - It should be functional name instead of user story 
 
