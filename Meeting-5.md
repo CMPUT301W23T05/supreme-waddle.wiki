@@ -31,8 +31,8 @@ Members attending:
 It should be functional instead of user story 
 
 **Backlog**
-Need more columns
-We could do state the progress in details 
+Need more columns.
+We could do state the progress in details.
 EXAMPLE: in progress —> testing —> JAVADOC —> DONE
 
 
