@@ -26,10 +26,14 @@ Members attending:
 - Ahmed 
 - Suyeon 
 
-## Takeaways
-
-
-## Questions
-
-
 ## Feedback
+Feed back
+> Branch name should be functional instead of user story 
+
+Backlog
+> Need more columns
+You could do state the progress in details 
+in progress —> testing—> JAVADOC —> done
+
+
+
