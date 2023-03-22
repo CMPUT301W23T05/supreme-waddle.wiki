@@ -27,12 +27,13 @@ Members attending:
 - Suyeon 
 
 ## Feedback
-> **Branch name** should be functional instead of user story 
+**Branch name** 
+It should be functional instead of user story 
 
-Backlog
-> Need more columns
-> We could do state the progress in details 
-> EXAMPLE: in progress —> testing —> JAVADOC —> DONE
+**Backlog**
+Need more columns
+We could do state the progress in details 
+EXAMPLE: in progress —> testing —> JAVADOC —> DONE
 
 
 
