@@ -20,7 +20,7 @@ _We want a mobile application that allows us to hunt for the coolest QR codes th
 * [Meeting 4 - Done!](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
 * [Pre-meeting - 2023/03/13](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Pre-meeting---2023-03-13)
 * [Pre-meeting - 2023/03/18](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Pre-Meeting-2023-03-18)
-* [Meeting 5 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-5)
+* [Meeting 5 - Not yet + Demo w/ Ty - 2023/03/20](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-5)
 * [Meeting 6 - Not yet](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-6)
 
 ## Project Milestones
