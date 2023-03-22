@@ -10,22 +10,6 @@ Members attending:
 - [X] Suyeon 
 - [X] Aaron
 
-## Sprint Planning 
-- Qingqiu Tan(Steven)
-- Aaron
-- Jing
-- Franco
-- Ahmed 
-- Suyeon 
-
-## Reviews
-- Qingqiu Tan(Steven)
-- Aaron
-- Jing
-- Franco
-- Ahmed 
-- Suyeon 
-
 ## Feedback
 **Branch name** 
 It should be functional name instead of user story 
