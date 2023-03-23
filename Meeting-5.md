@@ -15,20 +15,20 @@ Members attending:
 - Don't spend time on this much 
 
 **Branch name** 
-- It should be functional name instead of user story 
+- It should be a functional name instead of the user story
 
 **Backlog**
-Need more columns!
-- We could do state the progress in details
+Needs more columns!
+- We could state the progress in details
 - EXAMPLE: in progress —> testing —> JAVADOC —> DONE
 
 **General**
-- Leader board don't need to be top 10. It could be all of them unless sorted.
-- Taking pic with/without location permission
-- Allow the picture taking even if no location perimission
-- Go to wallet, after scan 
-- Naming with more posible options (DUCK) 
-- Make a pop up from map ( Name, score )
-- Fix proflie page for the all size of phones
+- Leaderboards don't need to be top 10. It could be all of them unless sorted.
+- Taking a pic with/without location permission
+- Allow the picture taking even if no location permission
+- Go to the wallet, after the scan 
+- Naming with more possible options (DUCK etc) 
+- Make a pop-up from the map ( Name, score )
+- Fix the profile page for all size phones
 
 
