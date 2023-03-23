@@ -21,7 +21,7 @@ Members attending:
 - Review by more than one person rather than one person
 
 **Backlog**
-Needs more columns!
+- Needs more columns!
 - We could state the progress in details
 - EXAMPLE: in progress —> testing —> JAVADOC —> DONE
 
