@@ -17,6 +17,9 @@ Members attending:
 **Branch name** 
 - It should be a functional name instead of the user story
 
+**Pull request**
+- Review by more than one person rather than one person
+
 **Backlog**
 Needs more columns!
 - We could state the progress in details
