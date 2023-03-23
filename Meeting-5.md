@@ -17,7 +17,7 @@ Members attending:
 **Branch name** 
 - It should be a functional name instead of the user story
 
-**Pull request**
+**Pull requests**
 - Review by more than one person rather than one person
 
 **Backlog**
