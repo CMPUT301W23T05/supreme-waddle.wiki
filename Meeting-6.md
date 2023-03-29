@@ -3,12 +3,12 @@
 ## Attendance
 
 Members attending:
-- [ ] Steven
-- [ ] Jing
-- [ ] Ahmed
-- [ ] Franco
-- [ ] Suyeon 
-- [ ] Aaron
+- [x] Steven
+- [x] Jing
+- [x] Ahmed
+- [x] Franco
+- [x] Suyeon 
+- [x] Aaron
 ## Sprint Planning 
 - Qingqiu Tan(Steven)
 - Aaron
