@@ -20,15 +20,30 @@ Members attending:
 ## Reviews
 - Qingqiu Tan(Steven)
 - Aaron
+  - changed map icons
+  - shows name of code in map on click
+  - started more details of card
+  - need to finish off more details
 - Jing
+  - finish off profile page
+  - do visual representation
+  - clickable leaderboard
 - Franco
 - Ahmed 
-- Suyeon 
+  - worked on login
+  - still need to fix some bugs
+- Suyeon
+  - started more details of card
 
-## Takeaways
-
+## Progress
+- 
 
 ## Questions
 
 
 ## Feedback
+- get started on tasks outside of user stories
+ - tests/javadocs
+ - for video, no audio recording, just visual (AND THIS IS BACKUP)
+ - think about what are THE MOST important things to focus on in the presentation
+ - make sure everyone is present for the demo
