@@ -66,7 +66,7 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
 - [Interface and Storyboard v2](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Part-3:-Interface-&-Storyboard-v2)
 - [Editable App work flow part4](https://www.edrawmax.com/online/share.html?code=973b90f4d0d811eda17a0a951ba8b83d)
 - [Editable App mockup part4](https://www.edrawmax.com/online/share.html?code=88e28b60d0d911edbe460a951ba8b83d)
-- [PART 3 UML](https://www.edrawmax.com/online/share.html?code=92032a8cc13511edb0f90a951ba8b83d)
+- [Part4 UML ](https://www.edrawmax.com/online/share.html?code=fc3d48e0d0dc11edb1470a54be41f961)
 - [Addressing Feedback](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Meeting-4)
 - Tool use 
   - UML Diagram,App Mockup and App Flow are drafted with google files and drawn by EdrawMax
