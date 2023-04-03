@@ -63,7 +63,6 @@ _**NOTE: A large percentage of the work was transferred from a different reposit
     - [User Stories List](https://github.com/orgs/CMPUT301W23T05/projects/5/views/2)
     - [Kanban board User Stories Tracker](https://github.com/orgs/CMPUT301W23T05/projects/5/views/3)
     - [Halfway Checkpoint User Stories](https://github.com/orgs/CMPUT301W23T05/projects/5/views/5)
-- [Interface and Storyboard v2](https://github.com/CMPUT301W23T05/supreme-waddle/wiki/Part-3:-Interface-&-Storyboard-v2)
 - [Editable App work flow part4](https://www.edrawmax.com/online/share.html?code=973b90f4d0d811eda17a0a951ba8b83d)
 - [Editable App mockup part4](https://www.edrawmax.com/online/share.html?code=88e28b60d0d911edbe460a951ba8b83d)
 - [Part4 UML ](https://www.edrawmax.com/online/share.html?code=fc3d48e0d0dc11edb1470a54be41f961)
